@@ -1,0 +1,17 @@
+.text__block {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  max-width: 720px;
+
+  h3 {
+    font-size: clamp(1.5rem, 1.3239rem + 0.7512vw, 2rem);
+    line-height: clamp(1.75rem, 1.5739rem + 0.7512vw, 2.25rem);
+    font-weight: 700;
+  }
+
+  p {
+    font-size: clamp(1rem, 0.912rem + 0.3756vw, 1.25rem);
+    line-height: clamp(1.375rem, 1.287rem + 0.3756vw, 1.625rem);
+  }
+}

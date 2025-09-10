@@ -1,0 +1,26 @@
+.questions {
+  padding-top: 86px;
+  @media (max-width: 1024px) {
+    padding-top: 29px;
+  }
+
+  & .container {
+    @media (max-width: 1024px) {
+      padding: 0 35px 0 44px;
+    }
+    @media (max-width: 580px) {
+      padding: 0 18px 0 16px;
+    }
+  }
+
+  & h3 {
+    font-size: clamp(2rem, 1.0328rem + 2.623vw, 3rem);
+    line-height: clamp(2.25rem, 1.2828rem + 2.623vw, 3.25rem);
+    font-weight: 600;
+    max-width: 375px;
+    margin-bottom: 24px;
+    @media (max-width: 768px) {
+      margin-bottom: 32px;
+    }
+  }
+}

@@ -1,0 +1,76 @@
+@use '../../../assets/scss/index' as ui;
+
+.selectWrapper {
+	position: relative;
+	// margin-right: 12px;
+}
+
+.selectButton {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	background: ui.$bg-primary;
+	color: ui.$clr-black;
+	padding: 13px 15px;
+	border-radius: 12px;
+	user-select: none;
+	width: 48px;
+	height: 48px;
+	font-weight: 600;
+	cursor: pointer;
+	box-shadow: 4px 4px 17px 0 rgba(34, 60, 80, 0.1);
+	transition: background-color 0.3s ease;
+
+	&:hover {
+		background-color: ui.$clr-white;
+	}
+}
+.dropdown {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	row-gap: 12px;
+	max-height: 200px;
+	min-width: 78px;
+	position: absolute;
+	top: 110%;
+	left: 0;
+	right: 0;
+	margin: 0.5rem 0 0 0;
+	background: ui.$bg-primary;
+	color: ui.$clr-black;
+	border-radius: 0.25rem;
+	-webkit-box-shadow: 4px 4px 17px 0 rgba(34, 60, 80, 0.1);
+	-moz-box-shadow: 4px 4px 17px 0 rgba(34, 60, 80, 0.1);
+	box-shadow: 4px 4px 17px 0 rgba(34, 60, 80, 0.1);
+	list-style: none;
+	padding: 8px;
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-10px);
+	transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+	z-index: 1000;
+	overflow-y: auto;
+	li {
+		width: 100%;
+	}
+	&.open {
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(0);
+	}
+}
+
+.option {
+	display: block;
+	cursor: pointer;
+	padding: 4px 8px;
+	border-radius: 8px;
+	transition: background-color 0.2s ease;
+	width: 100%;
+	&:hover,
+	&.selected {
+		background: ui.$clr-white;
+		color: ui.$clr-black;
+	}
+}

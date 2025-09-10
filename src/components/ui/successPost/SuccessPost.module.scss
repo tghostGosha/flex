@@ -1,0 +1,15 @@
+.success {
+  max-height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  img {
+    max-height: 400px;
+  }
+
+  p {
+    font-size: clamp(1.25rem, 0.6455rem + 1.6393vw, 1.875rem);
+    line-height: clamp(1.625rem, 0.8996rem + 1.9672vw, 2.375rem);
+  }
+}

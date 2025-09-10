@@ -1,0 +1,277 @@
+@use '../../../../assets/scss/index' as *;
+.bigBanner{
+  margin-bottom: 50px;
+  @media (max-width: 580px) {
+    margin-bottom: 34px;
+  }
+
+  & .bigBannerTop {
+    background-color: $bg-gray;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+    padding: 143px 0 112px 0;
+    align-items: flex-start;
+    @media (max-width: 1024px) {
+      padding: 106px 0 95px 0;
+    }
+    @media (max-width: 580px) {
+      border-top-left-radius: 52px;
+      border-top-right-radius: 52px;
+      padding: 55px 0 56px 0;
+    }
+  }
+ & .subText {
+   font-weight: 400;
+   font-size: 20px;
+   line-height: 26px;
+   color: $clr-secondary;
+ }
+  & .topInner {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    row-gap: 129px;
+    @media (max-width: 1024px) {
+      row-gap: 90px;
+      grid-template-rows: auto;
+    }
+    @media (max-width: 580px) {
+      row-gap: 79px;
+    }
+
+    & h2 {
+      text-align: left;
+      margin: 0;
+      @media (max-width: 1024px) {
+        font-size: 48px;
+        line-height: 52px;
+        text-align: center;
+      }
+      @media (max-width: 580px) {
+        font-size: 32px;
+        line-height: 36px;
+      }
+    }
+
+    & .license,
+    & .development {
+      scroll-margin-top: 80px;
+      grid-column: 1 / span 6;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      @media (max-width: 1024px) {
+        grid-column: span 12;
+        align-items: center;
+      }
+    }
+
+    & .license {
+      row-gap: 34px;
+      @media (max-width: 1024px) {
+        row-gap: 31px;
+      }
+      @media (max-width: 580px) {
+        row-gap: 25px;
+      }
+
+      & .subText {
+
+
+        @media (max-width: 1024px) {
+          max-width: 527px;
+
+          text-align: center;
+        }
+      }
+
+      & .button {
+        padding: 14px 114px;
+        border-radius: 16px;
+        @media (max-width: 1024px) {
+          margin-top: 17px;
+        }
+        @media (max-width: 580px) {
+          margin-top: 7px;
+        }
+      }
+    }
+
+    & .development {
+      row-gap: 25px;
+      @media (max-width: 1024px) {
+        row-gap: 31px;
+      }
+      @media (max-width: 580px) {
+        row-gap: 25px;
+      }
+
+      & .subText {
+        @media (max-width: 1024px) {
+          max-width: 527px;
+
+          text-align: center;
+        }
+      }
+    }
+
+    & .imgWrapper {
+      grid-column: 9 / span 4;
+      grid-row: 1 / span 2;
+      align-self: flex-start;
+      justify-self: center;
+      @media (max-width: 1024px) {
+        grid-column: span 12;
+        grid-row: 3 / span 1;
+        margin-top: -12px;
+
+      }
+      @media (max-width: 580px) {
+        display: flex;
+        justify-content: center;
+
+      }
+
+      & img {
+        @media (max-width: 1024px) {
+          max-height: 612px;
+        }
+        @media (max-width: 580px) {
+          max-height: 457px;
+          max-width: 223px;
+        }
+      }
+    }
+  }
+
+  & .bigBannerBottom {
+    background-color: $clr-accent;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+    @media (max-width: 580px) {
+
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    & .container {
+      padding: 96px 39px 92px 41px;
+      @media (max-width: 580px) {
+        padding: 54px 19px 58px 15px;
+
+      }
+    }
+
+    & .awardsWrapper {
+      background-color: $clr-white;
+      border-radius: 59px;
+      position: relative;
+      @media (max-width: 580px) {
+        border-radius: 41px;
+      }
+
+      & .awardsDescr {
+        display: flex;
+        row-gap: 24px;
+        flex-direction: column;
+        align-items: center;
+        max-width: 612px;
+        margin: 0 auto;
+        text-align: center;
+        padding: 71px 0 99px 0;
+        overflow: visible;
+        @media (max-width: 1024px) {
+          padding: 71px 0 203px 0;
+        }
+        @media (max-width: 580px) {
+          padding: 107px 0 314px 0;
+          row-gap: 25px;
+        }
+
+        & h2 {
+          margin: 0;
+          @media (max-width: 1024px) {
+            font-size: 64px;
+            line-height: 72px;
+          }
+          @media (max-width: 580px) {
+            font-size: 48px;
+            line-height: 52px;
+          }
+        }
+
+        & span {
+          font-weight: 700;
+          font-size: 32px;
+          line-height: 36px;
+          @media (max-width: 580px) {
+            font-size: 24px;
+            line-height: 28px;
+          }
+        }
+
+        & p {
+          font-size: 24px;
+          line-height: 31px;
+          @media (max-width: 580px) {
+            font-size: 16px;
+            line-height: 20px;
+            text-align: center;
+            padding: 0 20px;
+          }
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          left: -6.8rem;
+          top: -7rem;
+          width: 511px;
+          height: 403px;
+          background: url("../../../../assets/img/hand.png") no-repeat;
+          @media (max-width: 1024px) {
+            width: 378px;
+            height: 298px;
+            left: -5.5rem;
+            background-size: 91%;
+          }
+          @media (max-width: 580px) {
+            width: 200px;
+            height: 200px;
+            background-size: 103%;
+            right: -18px;
+            left: auto;
+            top: -3.4rem;
+          }
+        }
+
+        &::after {
+          content: "";
+          width: 100%;
+          height: 101%;
+          position: absolute;
+          right: 0;
+          bottom: -4rem;
+          background: url("../../../../assets/img/award1.png") top 0.2rem right 1.6rem no-repeat,
+          url("../../../../assets/img/award2.png") bottom 0.4rem right 7.1rem no-repeat;
+          @media (max-width: 1024px) {
+            width: 300px;
+            height: 350px;
+            right: -10px;
+            bottom: -3.7rem;
+            background: url("../../../../assets/img/award1.png") top 4rem right 0.5rem no-repeat,
+            url("../../../../assets/img/award2.png") bottom 0.4rem right 8.3rem no-repeat;
+            background-size: 48%;
+          }
+          @media (max-width: 580px) {
+            bottom: 2.5rem;
+            right: 29px;
+            background: url("../../../../assets/img/award1.png") top 8.2rem right 1.9rem no-repeat,
+            url("../../../../assets/img/award2.png") bottom 0.4rem right 8.3rem no-repeat;
+            background-size: 39%;
+          }
+        }
+      }
+    }
+  }
+}

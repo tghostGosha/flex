@@ -1,0 +1,94 @@
+@use '../../../../assets/scss/index' as *;
+.smallBanner {
+  border-radius: 80px;
+  background-color: $clr-accent;
+
+  padding: 84px 0 96px 0;
+  margin-bottom: 140px;
+  @media (max-width: 1024px) {
+    padding: 44px 0 49px 42px;
+    border-radius: 42px;
+    margin-bottom: 83px;
+  }
+  @media (max-width: 580px) {
+    padding: 41px 0 275px 0;
+    border-radius: 31px;
+    margin-bottom: 80px;
+    overflow: hidden;
+  }
+
+  & .container{
+    position: relative;
+  }
+
+
+  & .bannerLeft {
+    color: $clr-white;
+    @media (max-width: 580px) {
+      text-align: center;
+    }
+
+    & h2 {
+      line-height: 104px;
+      text-align: start;
+      color: $clr-white;
+      margin-bottom: 14px;
+      @media (max-width: 1024px) {
+        font-size: 32px;
+        line-height: 36px;
+        margin-bottom: 29px;
+      }
+      @media (max-width: 580px) {
+        padding-left: 0;
+        font-size: 31px;
+        margin-bottom: 25px;
+      }
+    }
+
+    & p {
+      color: $clr-white;
+      max-width: 542px;
+      font-size: 24px;
+      line-height: 31px;
+      margin-bottom: 34px;
+      @media (max-width: 1024px) {
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 25px;
+        max-width: 340px;
+      }
+      @media (max-width: 580px) {
+        max-width: 332px;
+        padding-left: 0;
+        margin-bottom: 34px;
+      }
+    }
+
+    & .btn-shop-white {
+      padding: 12px 42px;
+      @media (max-width: 1024px) {
+        padding: 12px 62px;
+      }
+      @media (max-width: 580px) {
+        padding: 12px 68px;
+      }
+    }
+  }
+
+  & .bannerRight {
+    position: absolute;
+    width: 387px;
+    right: 0;
+    bottom: -6rem;
+    @media (max-width: 1024px) {
+      width: 275px;
+      right: 3.6rem;
+      bottom: -49px;
+    }
+    @media (max-width: 580px) {
+      width: 230px;
+      bottom: -23rem;
+      right: 4.7rem;
+    }
+  }
+}

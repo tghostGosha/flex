@@ -1,0 +1,110 @@
+@use '../../../assets/scss/index' as ui;
+.form {
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(12, 1fr);
+  column-gap: 21px;
+  row-gap: 37px;
+  padding-top: 0;
+  padding-bottom: 64px;
+  @media (max-width: 768px) {
+    padding-top: 50px;
+    padding-bottom: 64px;
+  }
+  @media (max-width: 580px) {
+    padding-top: 16px;
+    padding-bottom: 64px;
+  }
+  .inputWrapper {
+    grid-column: span 6;
+    position: relative;
+    @media (max-width: ui.$tablet-max) {
+      grid-column: span 12;
+    }
+    input {
+      padding-top: 27px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid ui.$clr-gray-light;
+      background-color: transparent;
+      color: ui.$clr-black;
+      outline: 0;
+      transition: all 0.3s;
+      margin-bottom: 18px;
+      @media (max-width: ui.$tablet-max) {
+        padding-top: 20px;
+        padding-bottom: 4px;
+        margin: 0;
+        padding-left: 0;
+      }
+    }
+
+    :global(.react-tel-input .selected-flag){
+      height: 30px;
+    }
+    :global(.react-tel-input .flag-dropdown){
+      border: none;
+      height: 30px;
+      bottom: 21px;
+      top: unset;
+      @media (max-width: ui.$tablet-max) {
+        bottom: 4px;
+      }
+    }
+    :global(.react-tel-input input ){
+      padding-left: 47px !important;
+    }
+  }
+
+  :global(.smart-captcha) {
+    position: absolute;
+    left: 0;
+    bottom: 16px;
+    @media (max-width: 1024px) {
+      position: relative;
+      bottom: auto;
+      grid-row: 4 / span 1;
+      grid-column: 1 / span 4;
+    }
+    @media (max-width: ui.$tablet-max) {
+      grid-row: 7 / span 1;
+    }
+
+  }
+  .submitButton {
+    grid-row: 3 / span 1;
+    grid-column: 7 / span 3;
+    height: 58px;
+    @media (max-width: 1024px) {
+      grid-column: 7 / span 6;
+    }
+    @media (max-width: ui.$tablet-max) {
+      grid-row: 6 / span 1;
+      grid-column: span 12;
+    }
+  }
+  .confident {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    grid-row: 4 / span 1;
+    grid-column: 7 / span 6;
+    font-size: 14px;
+    line-height: 20px;
+    color: ui.$clr-gray--dark;
+    @media (max-width: ui.$tablet-max) {
+      grid-column: span 12;
+      grid-row: 7 / span 1;
+    }
+    .black {
+      display: inline;
+      color: ui.$clr-black;
+    }
+  }
+
+}
+.error {
+  position: absolute;
+  color: ui.$clr-red;
+  left: 0;
+  bottom: -0.5rem;
+}

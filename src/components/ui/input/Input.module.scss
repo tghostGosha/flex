@@ -1,0 +1,47 @@
+@use '../../../assets/scss/index' as ui;
+.input__wrapper {
+  position: relative;
+  display: block;
+}
+.input {
+  padding-top: 27px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid ui.$clr-gray-light;
+  background-color: transparent;
+  color: ui.$clr-black;
+  outline: 0;
+  transition: all .3s;
+  margin-bottom: 18px;
+
+}
+
+.data__label {
+  position: absolute;
+  display: block;
+  color: ui.$clr-gray--dark;
+  cursor: text;
+  font-size: 14px;
+  line-height: 20px;
+  transform: translateY(-68px);
+  transition: all .3s;
+  pointer-events: none;
+  @media (max-width: ui.$tablet-max) {
+    transform: translateY(-48px);
+  }
+}
+.input__wrapper>input[placeholder=" "]:not(:focus):placeholder-shown+span {
+  transform: translateY(-48px);
+  font-size: 16px;
+  line-height: 22px;
+  color: ui.$clr-black;
+  @media (max-width: ui.$tablet-max) {
+    transform: translateY(-24px);
+  }
+}
+
+.error {
+  position: absolute;
+  color: ui.$clr-red;
+  left: 0;
+  bottom: -0.5rem;
+}

@@ -1,0 +1,164 @@
+@use '../assets/scss/index' as *;
+
+
+.typed-cursor {
+	color: #6d4df3;
+}
+ #typed-content {
+	height: 27px;
+}
+html,
+body {
+	max-width: 100vw;
+	overflow-x: hidden;
+}
+ul,
+ol {
+	list-style: none;
+}
+
+a,
+button,
+span {
+	display: inline-block;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+p {
+	color: $clr-black--light;
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+input,
+button,
+textarea {
+	border: none;
+	font-family: inherit;
+	font-size: inherit;
+	outline: none;
+}
+
+input,
+textarea {
+	width: 100%;
+	color: inherit;
+}
+
+button {
+	background: none;
+	cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	padding: 0;
+	border: 0;
+	margin: 0;
+	font: inherit;
+	font-size: 100%;
+}
+body {
+	padding-top: 56px;
+	color: $clr-black;
+	font-family: 'Proxima Nova Regular', Arial, sans-serif;
+	font-size: 14px;
+	overflow-x: hidden;
+	-webkit-text-size-adjust: none;
+	background-color: $clr-background-body;
+	@media (width >= 768px) {
+		padding-top: 60px;
+	}
+
+	@media (width >= 1155px) {
+		padding-top: 80px;
+	}
+}
+html {
+	scroll-behavior: smooth;
+}
+.body--card {
+	padding-top: 0;
+}
+h2 {
+	font-size: 64px;
+	line-height: 72px;
+	font-weight: 600;
+	@media (max-width: 1024px) {
+		font-size: 48px;
+		line-height: 52px;
+	}
+	@media (max-width: 767px) {
+		font-size: 32px;
+		line-height: 36px;
+	}
+}
+h4 {
+	font-size: 24px;
+	line-height: 28px;
+	font-weight: 700;
+	@media (max-width: 1024px) {
+		font-size: 20px;
+		line-height: 26px;
+	}
+}
+svg {
+	transition: all 0.2s ease-in 0s;
+}
+.container {
+	max-width: 1280px;
+	padding: 0 10px;
+	margin: 0 auto;
+
+	@media (width >= 375px) {
+		padding: 0 16px;
+	}
+
+	@media (width >= 768px) {
+		padding: 0 40px;
+	}
+}
+.shop__container {
+	width: 100%;
+	max-width: 1261px;
+	margin: 0 auto;
+	padding: 0 20px;
+	@media (max-width: 1024px) {
+		padding: 0 20px;
+	}
+	@media (max-width: 580px) {
+		padding: 0 16px;
+	}
+
+}
+	//.body--fixed {
+//  overflow: hidden;
+//}
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+.container {
+	max-width: 1440px;
+	padding: 0 10px;
+	margin: 0 auto;
+}

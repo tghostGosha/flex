@@ -1,0 +1,23 @@
+.text__animation {
+  display: flex;
+  align-items: center;
+  column-gap: 3px;
+  padding: 8px;
+  background-color: #f8f7f5;
+  border-radius: 12px;
+  margin: 39px 0 0 0;
+  max-width: 343px;
+  font-size: 24px;
+  @media (max-width: 1024px) {
+    margin: 28px 0 35px 0;
+  }
+  @media (max-width: 768px) {
+    margin: 0 0 0 0;
+  }
+  & .typed-cursor {
+    color: #6d4df3;
+  }
+  & #content {
+    height: 27px;
+  }
+}

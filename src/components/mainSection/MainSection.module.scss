@@ -1,0 +1,18 @@
+@use '../../assets/scss/index' as *;
+.shop__main {
+  background-color: $clr-white;
+  border-top-left-radius: 88px;
+  border-top-right-radius: 88px;
+  padding-top: 116px;
+  padding-bottom: 176px;
+  @media (max-width: 1024px) {
+    padding-top: 83px;
+    padding-bottom: 80px;
+  }
+  @media (max-width: 580px) {
+    padding-top: 55px;
+    padding-bottom: 109px;
+    border-top-left-radius: 52px;
+    border-top-right-radius: 52px;
+  }
+}

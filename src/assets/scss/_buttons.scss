@@ -1,0 +1,70 @@
+@use './colors';
+
+.btn-primary {
+
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 15px 0;
+	border: 2px solid $clr-accent;
+	border-radius: 8px;
+	background: $clr-white;
+	color: $clr-accent;
+	font-weight: 600;
+
+	&:hover {
+		background: $clr-accent;
+		color: $clr-white;
+	}
+}
+.btn-shop {
+	
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	padding: 14px 16px;
+	border: 2px solid $clr-accent;
+	border-radius: 12px;
+	background-color: $clr-accent;
+	color: #fff;
+	font-weight: 600;
+	gap: 16px;
+	transition: all 0.3s ease-in 0s;
+	margin: 0;
+	& img {
+		width: 24px;
+		height: 24px;
+	}
+	&:hover {
+		background-color: transparent;
+		color: $clr-accent;
+	}
+}
+.btn-shop-white {
+
+	display: flex;
+	flex-shrink: 0;
+	align-items: center;
+	justify-content: center;
+	padding: 14px 16px;
+	border: 2px solid #fff;
+	border-radius: 12px;
+	background-color: #fff;
+	color: $clr-accent;
+	font-weight: 600;
+	gap: 16px;
+	transition: 0.3s;
+	margin: 0;
+	& svg {
+		transition: 0.3s;
+	}
+	&:hover {
+		background-color: transparent;
+		color: #fff;
+	}
+	&:hover svg {
+		color: #fff;
+	}
+}

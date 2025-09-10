@@ -1,0 +1,31 @@
+
+
+@font-face {
+  font-family: "Proxima Nova Regular";
+  src: url("$fonts/Proxima-Nova/ProximaNova-Regular.eot");
+  src:
+    url("$fonts/Proxima-Nova/ProximaNova-Regular.eot?#iefix")
+      format("embedded-opentype"),
+    url("$fonts/Proxima-Nova/ProximaNova-Regular.woff") format("woff"),
+    url("$fonts/Proxima-Nova/ProximaNova-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Proxima Nova Regular";
+  font-style: normal;
+  font-weight: 600;
+  src:
+    url("$fonts/Proxima-Nova/Proxima-Nova_Semibold_W.woff2") format("woff2"),
+    url("$fonts/Proxima-Nova/Proxima-Nova_Semibold_W.woff") format("woff");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Proxima Nova Regular";
+  font-style: normal;
+  font-weight: 700;
+  src:
+    url("$fonts/Proxima-Nova/Proxima-Nova_Bold_W.woff2") format("woff2"),
+    url("$fonts/Proxima-Nova/Proxima-Nova_Bold_W.woff") format("woff");
+}
